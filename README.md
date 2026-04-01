@@ -18,9 +18,7 @@ A FastAPI-based application for analyzing images using OpenAI's GPT-4o multimoda
 
 ## Setup
 1. **Clone the repository:**
-   ```sh
-   git clone https://github.com/Ranjitpython1991/image-analyzer.git
-   cd image-analyzer
+
    ```
 2. **Install dependencies:**
    ```sh
